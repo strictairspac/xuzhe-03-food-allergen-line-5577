@@ -72,3 +72,4 @@ html[data-dark=true] {
   --inverse: oklch(.23 .04 var(--hue));
   color-scheme: dark;
 }
+html[data-dark=true] .conflicts { background: color-mix(in oklch, var(--warn), var(--panel) 82%); }
